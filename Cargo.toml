@@ -1,19 +1,15 @@
 [package]
-name = "cargo-action-fmt"
-version = "1.0.4"
-edition = "2024"
-license = "MIT"
-repository = "https://github.com/olix0r/cargo-action-fmt"
 description = """
 Converts cargo check (and clippy) JSON output to the GitHub Action error format
 """
+edition = "2024"
+license = "MIT"
+name = "cargo-action-fmt"
+repository = "https://github.com/olix0r/cargo-action-fmt"
+version = "1.0.4"
 
 [dependencies]
-anyhow = "1"
-serde = { version = "1", features = ["derive"] }
+anyhow     = "1"
+clap       = { version = "4", default-features = false, features = ["derive", "std"] }
+serde      = { version = "1", features = ["derive"] }
 serde_json = "1"
-
-[dependencies.clap]
-version = "4"
-default-features = false
-features = ["derive", "std"]
