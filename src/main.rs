@@ -15,6 +15,7 @@ struct Args {
 
 #[derive(Clone, Debug, serde::Deserialize)]
 #[serde(tag = "reason", rename_all = "kebab-case")]
+#[expect(dead_code, reason = "some variants are not used yet")]
 enum CargoMessage {
     CompilerArtifact(json::Value),
     BuildScriptExecuted(json::Value),
